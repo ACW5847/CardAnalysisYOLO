@@ -1,0 +1,25 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm configuration
+.idea/
+
+# Datasets
+/dataset/
+/dataset_clean/
+
+# Generated results
+/runs/
+
+# Model weights
+*.pt
+!models/best.pt
+
+# Temporary files
+*.zip
+*.log
+.DS_Store
+Thumbs.db
