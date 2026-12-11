@@ -8,7 +8,7 @@ from ultralytics import YOLO
 if __name__ == "__main__":
 
     weights = Path(
-        "runs/detect/TrainingResults/PlayingCards/weights/best.pt"
+        "models/best.pt"
     )
 
     dataset = Path("dataset_clean/data.yaml").resolve()
