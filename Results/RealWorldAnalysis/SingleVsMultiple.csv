@@ -1,0 +1,3 @@
+category,actual,predicted,localized,correct,misclassified,missed,false_positives,visual_match_precision,visual_match_recall,rank_accuracy,suit_accuracy,complete_recognition,complete_accuracy_matched
+Single card,26,23,23,14,9,3,0,100.0,88.46153846153847,65.21739130434783,91.30434782608695,53.84615384615385,60.869565217391305
+Multiple cards,37,32,32,11,21,5,0,100.0,86.48648648648648,37.5,96.875,29.72972972972973,34.375

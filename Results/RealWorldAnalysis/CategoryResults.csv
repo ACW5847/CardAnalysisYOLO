@@ -1,0 +1,10 @@
+category,actual,predicted,localized,correct,misclassified,missed,false_positives,visual_match_precision,visual_match_recall,rank_accuracy,suit_accuracy,complete_recognition,complete_accuracy_matched
+Numbered singles,10,10,10,6,4,0,0,100.0,100.0,60.0,100.0,60.0,60.0
+Face cards,8,5,5,1,4,3,0,100.0,62.5,40.0,60.0,12.5,20.0
+Consecutive,12,12,12,5,7,0,0,100.0,100.0,41.666666666666664,100.0,41.666666666666664,41.666666666666664
+Mixed,12,12,12,3,9,0,0,100.0,100.0,33.333333333333336,91.66666666666667,25.0,25.0
+Overlapping,13,8,8,3,5,5,0,100.0,61.53846153846154,37.5,100.0,23.076923076923077,37.5
+Lighting,3,3,3,2,1,0,0,100.0,100.0,66.66666666666667,100.0,66.66666666666667,66.66666666666667
+Angles,3,3,3,3,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0
+Distance,2,2,2,2,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0
+Negative,0,0,0,0,0,0,0,nan,nan,nan,nan,nan,nan

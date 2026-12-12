@@ -4,19 +4,29 @@ venv/
 __pycache__/
 *.pyc
 
-# PyCharm configuration
+# IDE configuration
 .idea/
 
 # Datasets
 /dataset/
 /dataset_clean/
+*.cache
 
-# Generated results
+# Generated training files
 /runs/
 
-# Model weights
+# Redundant model weights
 *.pt
 !models/best.pt
+
+# Intermediate experimental results
+/Results/ResolutionTests/
+/Results/AugmentationTest/
+/Results/MultiScaleResults/
+/Results/TwoStageResults/
+/Results/ScaleMatchedResults/
+/Results/LabelCheckResults/
+**/ProcessedCards/
 
 # Temporary files
 *.zip

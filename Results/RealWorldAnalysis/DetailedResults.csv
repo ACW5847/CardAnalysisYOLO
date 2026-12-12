@@ -1,0 +1,64 @@
+image,category,status,actual_rank,actual_suit,predicted_rank,predicted_suit,confidence
+Test01.png,Numbered singles,Misclassified,10,Diamonds,7,Diamonds,0.982788
+Test02.png,Numbered singles,Correct,5,Clubs,5,Clubs,0.826956
+Test03.png,Numbered singles,Correct,2,Spades,2,Spades,0.818439
+Test04.png,Numbered singles,Correct,4,Hearts,4,Hearts,0.842457
+Test05.png,Numbered singles,Misclassified,8,Diamonds,6,Diamonds,0.845717
+Test06.png,Numbered singles,Misclassified,9,Clubs,8,Clubs,0.886166
+Test07.png,Numbered singles,Correct,6,Spades,6,Spades,0.800881
+Test08.png,Numbered singles,Correct,7,Hearts,7,Hearts,0.881492
+Test09.png,Numbered singles,Correct,3,Hearts,3,Hearts,0.897728
+Test10.png,Numbered singles,Misclassified,6,Diamonds,3,Diamonds,0.433264
+Test11.png,Face cards,Misclassified,J,Hearts,Q,Diamonds,0.252483
+Test12.png,Face cards,Missed,K,Clubs,,,
+Test13.png,Face cards,Misclassified,J,Clubs,J,Spades,0.678304
+Test14.png,Face cards,Missed,K,Hearts,,,
+Test15.png,Face cards,Missed,Q,Hearts,,,
+Test16.png,Face cards,Misclassified,Q,Spades,J,Spades,0.945882
+Test17.png,Face cards,Misclassified,K,Spades,J,Spades,0.954755
+Test18.png,Face cards,Correct,K,Diamonds,K,Diamonds,0.425238
+Test19.png,Consecutive,Correct,5,Spades,5,Spades,0.956525
+Test19.png,Consecutive,Correct,4,Spades,4,Spades,0.764633
+Test19.png,Consecutive,Misclassified,3,Spades,2,Spades,0.698163
+Test20.png,Consecutive,Misclassified,4,Diamonds,2,Diamonds,0.876786
+Test20.png,Consecutive,Correct,2,Diamonds,2,Diamonds,0.846948
+Test20.png,Consecutive,Misclassified,3,Diamonds,A,Diamonds,0.272617
+Test21.png,Consecutive,Misclassified,7,Clubs,6,Clubs,0.965626
+Test21.png,Consecutive,Correct,6,Clubs,6,Clubs,0.933971
+Test21.png,Consecutive,Misclassified,8,Clubs,7,Clubs,0.860791
+Test22.png,Consecutive,Correct,8,Hearts,8,Hearts,0.894322
+Test22.png,Consecutive,Misclassified,10,Hearts,8,Hearts,0.827627
+Test22.png,Consecutive,Misclassified,9,Hearts,8,Hearts,0.491877
+Test23.png,Mixed,Correct,6,Hearts,6,Hearts,0.97365
+Test23.png,Mixed,Misclassified,4,Clubs,2,Clubs,0.463205
+Test23.png,Mixed,Misclassified,9,Diamonds,7,Diamonds,0.422861
+Test24.png,Mixed,Misclassified,9,Spades,8,Spades,0.911158
+Test24.png,Mixed,Correct,7,Diamonds,7,Diamonds,0.767228
+Test24.png,Mixed,Misclassified,10,Clubs,8,Clubs,0.657173
+Test25.png,Mixed,Misclassified,5,Diamonds,2,Diamonds,0.775399
+Test25.png,Mixed,Misclassified,5,Hearts,3,Hearts,0.681216
+Test25.png,Mixed,Misclassified,3,Clubs,A,Clubs,0.283703
+Test26.png,Mixed,Correct,8,Spades,8,Spades,0.916187
+Test26.png,Mixed,Misclassified,2,Clubs,A,Clubs,0.536192
+Test26.png,Mixed,Misclassified,2,Hearts,2,Diamonds,0.455324
+Test27.png,Overlapping,Correct,7,Spades,7,Spades,0.81406
+Test27.png,Overlapping,Misclassified,9,Diamonds,8,Diamonds,0.70601
+Test27.png,Overlapping,Missed,10,Spades,,,
+Test28.png,Overlapping,Misclassified,5,Clubs,6,Clubs,0.7864
+Test28.png,Overlapping,Missed,7,Diamonds,,,
+Test28.png,Overlapping,Missed,6,Hearts,,,
+Test29.png,Overlapping,Misclassified,10,Hearts,8,Hearts,0.835732
+Test29.png,Overlapping,Misclassified,4,Clubs,5,Clubs,0.454348
+Test29.png,Overlapping,Missed,9,Spades,,,
+Test30.png,Overlapping,Correct,6,Clubs,6,Clubs,0.943429
+Test30.png,Overlapping,Correct,7,Clubs,7,Clubs,0.80109
+Test30.png,Overlapping,Misclassified,2,Diamonds,A,Diamonds,0.424568
+Test30.png,Overlapping,Missed,8,Diamonds,,,
+Test31.png,Lighting,Misclassified,10,Diamonds,7,Diamonds,0.938932
+Test32.png,Lighting,Correct,2,Spades,2,Spades,0.862658
+Test33.png,Lighting,Correct,8,Spades,8,Spades,0.915453
+Test34.png,Angles,Correct,J,Spades,J,Spades,0.601448
+Test35.png,Angles,Correct,5,Diamonds,5,Diamonds,0.764126
+Test36.png,Angles,Correct,A,Hearts,A,Hearts,0.882698
+Test37.png,Distance,Correct,A,Clubs,A,Clubs,0.270838
+Test38.png,Distance,Correct,A,Clubs,A,Clubs,0.797642

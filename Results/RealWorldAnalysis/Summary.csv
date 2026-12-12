@@ -1,0 +1,2 @@
+actual,predicted,localized,correct,misclassified,missed,false_positives,visual_match_precision,visual_match_recall,rank_accuracy,suit_accuracy,complete_recognition,complete_accuracy_matched
+63,55,55,25,30,8,0,100.0,87.3015873015873,49.09090909090909,94.54545454545455,39.682539682539684,45.45454545454545

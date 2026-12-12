@@ -1,0 +1,41 @@
+image,category,actual,predicted,localized,correct,misclassified,missed,false_positives,visual_match_precision,visual_match_recall,rank_accuracy,suit_accuracy,complete_recognition,complete_accuracy_matched,success
+Test01.png,Numbered singles,1,1,1,0,1,0,0,100.0,100.0,0.0,100.0,0.0,0.0,False
+Test02.png,Numbered singles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test03.png,Numbered singles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test04.png,Numbered singles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test05.png,Numbered singles,1,1,1,0,1,0,0,100.0,100.0,0.0,100.0,0.0,0.0,False
+Test06.png,Numbered singles,1,1,1,0,1,0,0,100.0,100.0,0.0,100.0,0.0,0.0,False
+Test07.png,Numbered singles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test08.png,Numbered singles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test09.png,Numbered singles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test10.png,Numbered singles,1,1,1,0,1,0,0,100.0,100.0,0.0,100.0,0.0,0.0,False
+Test11.png,Face cards,1,1,1,0,1,0,0,100.0,100.0,0.0,0.0,0.0,0.0,False
+Test12.png,Face cards,1,0,0,0,0,1,0,nan,0.0,nan,nan,0.0,nan,False
+Test13.png,Face cards,1,1,1,0,1,0,0,100.0,100.0,100.0,0.0,0.0,0.0,False
+Test14.png,Face cards,1,0,0,0,0,1,0,nan,0.0,nan,nan,0.0,nan,False
+Test15.png,Face cards,1,0,0,0,0,1,0,nan,0.0,nan,nan,0.0,nan,False
+Test16.png,Face cards,1,1,1,0,1,0,0,100.0,100.0,0.0,100.0,0.0,0.0,False
+Test17.png,Face cards,1,1,1,0,1,0,0,100.0,100.0,0.0,100.0,0.0,0.0,False
+Test18.png,Face cards,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test19.png,Consecutive,3,3,3,2,1,0,0,100.0,100.0,66.66666666666667,100.0,66.66666666666667,66.66666666666667,False
+Test20.png,Consecutive,3,3,3,1,2,0,0,100.0,100.0,33.333333333333336,100.0,33.333333333333336,33.333333333333336,False
+Test21.png,Consecutive,3,3,3,1,2,0,0,100.0,100.0,33.333333333333336,100.0,33.333333333333336,33.333333333333336,False
+Test22.png,Consecutive,3,3,3,1,2,0,0,100.0,100.0,33.333333333333336,100.0,33.333333333333336,33.333333333333336,False
+Test23.png,Mixed,3,3,3,1,2,0,0,100.0,100.0,33.333333333333336,100.0,33.333333333333336,33.333333333333336,False
+Test24.png,Mixed,3,3,3,1,2,0,0,100.0,100.0,33.333333333333336,100.0,33.333333333333336,33.333333333333336,False
+Test25.png,Mixed,3,3,3,0,3,0,0,100.0,100.0,0.0,100.0,0.0,0.0,False
+Test26.png,Mixed,3,3,3,1,2,0,0,100.0,100.0,66.66666666666667,66.66666666666667,33.333333333333336,33.333333333333336,False
+Test27.png,Overlapping,3,2,2,1,1,1,0,100.0,66.66666666666667,50.0,100.0,33.333333333333336,50.0,False
+Test28.png,Overlapping,3,1,1,0,1,2,0,100.0,33.333333333333336,0.0,100.0,0.0,0.0,False
+Test29.png,Overlapping,3,2,2,0,2,1,0,100.0,66.66666666666667,0.0,100.0,0.0,0.0,False
+Test30.png,Overlapping,4,3,3,2,1,1,0,100.0,75.0,66.66666666666667,100.0,50.0,66.66666666666667,False
+Test31.png,Lighting,1,1,1,0,1,0,0,100.0,100.0,0.0,100.0,0.0,0.0,False
+Test32.png,Lighting,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test33.png,Lighting,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test34.png,Angles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test35.png,Angles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test36.png,Angles,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test37.png,Distance,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test38.png,Distance,1,1,1,1,0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,True
+Test39.png,Negative,0,0,0,0,0,0,0,nan,nan,nan,nan,nan,nan,True
+Test40.png,Negative,0,0,0,0,0,0,0,nan,nan,nan,nan,nan,nan,True
